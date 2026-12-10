@@ -51,6 +51,7 @@ modules:
       # other
       - lm_sensors # used by the fan-control
       - webkit2gtk4.1 # QIDI Studio library
+      - kmod-v4l2loopback # virtual camera in OBS
 
   - type: signing # this sets up the proper policy & signing files for signed images to work fully
 
