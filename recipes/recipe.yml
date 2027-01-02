@@ -51,12 +51,6 @@ modules:
       # other
       - lm_sensors # used by the fan-control
       - webkit2gtk4.1 # QIDI Studio library
-
-  - type: rpm-ostree
-    repos:
-      - https://mirrors.rpmfusion.org/free/fedora/rpmfusion-free-release-%OS_VERSION%.noarch.rpm
-    install:
-      - akmod-v4l2loopback # virtual camera in OBS
   
   - type: signing # this sets up the proper policy & signing files for signed images to work fully
 
